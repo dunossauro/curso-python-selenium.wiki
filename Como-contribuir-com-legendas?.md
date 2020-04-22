@@ -28,5 +28,25 @@ Após clicar em legendas um novo menu será apresentado, você deve clicar em `a
 
 ### Passo 5: Selecionar idioma
 
-### Passo 1
-### Passo 1
+Na tela de seleção de idiomas, você vai encontrar a legenda que já foi criada pelo youtube de forma automática, vamos clicar nela
+
+![](https://i.postimg.cc/vZFH76cn/03-pt-automatico.png)
+
+# Agora você deve escolher entre duas opções
+
+1. Editar as legendas no próprio youtube (maneira mais simples)
+2. Baixar as legendas (Maneira que podemos fazer revisão)
+
+Não se esqueça que qualquer maneira que você escolher será MUITO válida e nós vamos adorar contar com a sua contribuição.
+
+## Processo pelo próprio youtube
+
+### passo 1: Clicando em editar legenda
+
+![](https://i.postimg.cc/7PSBYfp6/a-editar.png)
+
+### Passo 2: Agora você já está no menu de edição das legendas
+
+![](https://i.postimg.cc/rpC12rdX/a-legendar.png)
+
+Nessa página, apertando o play, você pode editar a legenda no tempo do vídeo junto com a fala
