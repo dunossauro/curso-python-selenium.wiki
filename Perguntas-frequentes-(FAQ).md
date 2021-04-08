@@ -1,0 +1,1 @@
+Página destinada a perguntas frequentes feitas no grupo do curso
